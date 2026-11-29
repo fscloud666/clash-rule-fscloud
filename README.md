@@ -1,0 +1,1 @@
+使用方法：搭配sub-store使用，给你的定位链接添加配置规则，进入sub-store, 左侧选择file,然后点击添加,右下角类型选择Mihomo-Config,在里面的设置页面选择你要配置规则的订阅分组。然后选择脚本操作，贴入链接即可:https://raw.githubusercontent.com/fscloud666/clash-rule-fscloud/refs/heads/main/fscloud.js

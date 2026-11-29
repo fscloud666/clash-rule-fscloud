@@ -1,7 +1,5 @@
-// Sub-Store 覆写脚本 — Bob 定制版 (Mihomo / Clash)，2026-11-28 重写：去掉自动选择，新增 💱 金融平台，服务组选项统一，AI/油管/谷歌/金融平台默认节点选择，苹果/香港银行默认 DIRECT，顺序：金融平台、香港银行、苹果服务；去掉 DNS 覆写
-// 改动：不再覆写 DNS，保留 Sub-Store 原来的 DNS，只改分组和规则
-// 用法：上传到 GitHub 覆盖 fscloud.js 后，Sub-Store 里重新生成 Mihomo 配置，FlClash 更新订阅
-// Raw 链接：https://raw.githubusercontent.com/fscloud666/clash-rule-fkbob/refs/heads/main/fscloud.js
+// Sub-Store 覆写脚本定制版 (Mihomo / Clash)，2026-11-29
+
 function main(config) {
   const override = {
   "proxy-groups": [

@@ -1,5 +1,5 @@
-// Sub-Store 覆写脚本定制版 (Mihomo / Clash)，2026-11-29
-
+// Sub-Store 覆写脚本 —定制版 
+// 用法：上传到 GitHub 覆盖 fscloud.js 后，Sub-Store 里重新生成 Mihomo 配置，FlClash 更新订阅
 function main(config) {
   const override = {
   "proxy-groups": [
@@ -356,6 +356,10 @@ function main(config) {
     "DOMAIN,translate.googleapis.com,📹 油管视频",
     "DOMAIN,translate-pa.googleapis.com,📹 油管视频",
     "RULE-SET,Google,🔍 谷歌服务",
+    "DOMAIN-SUFFIX,muse.ai,🤖 AI 服务",
+    "DOMAIN-SUFFIX,metaaiusercontent.com,🤖 AI 服务",
+    "DOMAIN-SUFFIX,ecto1usercontent.com,🤖 AI 服务",
+    "DOMAIN-SUFFIX,meta-agents-apps.workers.dev,🤖 AI 服务",
     "RULE-SET,AI,🤖 AI 服务",
     "RULE-SET,YouTube,📹 油管视频",
     "RULE-SET,BiliBili,🔒 国内服务",

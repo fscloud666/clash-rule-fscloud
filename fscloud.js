@@ -1,5 +1,5 @@
-// Sub-Store 覆写脚本 —定制版 
-// 用法：上传到 GitHub 覆盖 fscloud.js 后，Sub-Store 里重新生成 Mihomo 配置，FlClash 更新订阅
+// Sub-Store 覆写脚本 (Mihomo / Clash)，2026-12-03
+
 function main(config) {
   const override = {
   "proxy-groups": [
@@ -75,7 +75,85 @@ function main(config) {
       "exclude-filter": "🇭🇰|HK|Hong|hong|香港|深港|沪港|京港|港|🇹🇼|TW|TWN|Taiwan|Taipei|taiwan|台湾|台灣|台北|台中|新北|彰化|🇯🇵|JP|Japan|japan|Tokyo|tokyo|日本|东京|大阪|🇺🇸|US|USA|America|america|United States|美国|凤凰城|洛杉矶|西雅图|芝加哥|纽约|沪美|美"
     },
     {
-      "name": "🤖 AI 服务",
+      "name": "🏠 私有网络",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 节点选择",
+        "REJECT"
+      ]
+    },
+    {
+      "name": "🔒 国内服务",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 节点选择",
+        "REJECT"
+      ]
+    },
+    {
+      "name": "🍏 苹果服务",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 节点选择",
+        "✋ 手动选择",
+        "🇭🇰 香港节点",
+        "🇹🇼 台湾节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🌐 其他节点",
+        "REJECT"
+      ]
+    },
+    {
+      "name": "🔍 谷歌服务",
+      "type": "select",
+      "proxies": [
+        "🚀 节点选择",
+        "✋ 手动选择",
+        "🇭🇰 香港节点",
+        "🇹🇼 台湾节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🌐 其他节点",
+        "DIRECT",
+        "REJECT"
+      ]
+    },
+    {
+      "name": "🤖 人工智能",
+      "type": "select",
+      "proxies": [
+        "🚀 节点选择",
+        "✋ 手动选择",
+        "🇭🇰 香港节点",
+        "🇹🇼 台湾节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🌐 其他节点",
+        "DIRECT",
+        "REJECT"
+      ]
+    },
+    {
+      "name": "🎵 海外抖音",
+      "type": "select",
+      "proxies": [
+        "🚀 节点选择",
+        "✋ 手动选择",
+        "🇭🇰 香港节点",
+        "🇹🇼 台湾节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🌐 其他节点",
+        "DIRECT",
+        "REJECT"
+      ]
+    },
+    {
+      "name": "💬 海外社交",
       "type": "select",
       "proxies": [
         "🚀 节点选择",
@@ -91,21 +169,6 @@ function main(config) {
     },
     {
       "name": "📹 油管视频",
-      "type": "select",
-      "proxies": [
-        "🚀 节点选择",
-        "✋ 手动选择",
-        "🇭🇰 香港节点",
-        "🇹🇼 台湾节点",
-        "🇯🇵 日本节点",
-        "🇺🇸 美国节点",
-        "🌐 其他节点",
-        "DIRECT",
-        "REJECT"
-      ]
-    },
-    {
-      "name": "🔍 谷歌服务",
       "type": "select",
       "proxies": [
         "🚀 节点选择",
@@ -150,10 +213,9 @@ function main(config) {
       ]
     },
     {
-      "name": "🍏 苹果服务",
+      "name": "🎮 游戏平台",
       "type": "select",
       "proxies": [
-        "DIRECT",
         "🚀 节点选择",
         "✋ 手动选择",
         "🇭🇰 香港节点",
@@ -161,6 +223,7 @@ function main(config) {
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
+        "DIRECT",
         "REJECT"
       ]
     },
@@ -183,28 +246,16 @@ function main(config) {
       ]
     },
     {
-      "name": "🏠 私有网络",
-      "type": "select",
-      "proxies": [
-        "DIRECT",
-        "🚀 节点选择",
-        "REJECT"
-      ]
-    },
-    {
-      "name": "🔒 国内服务",
-      "type": "select",
-      "proxies": [
-        "DIRECT",
-        "🚀 节点选择",
-        "REJECT"
-      ]
-    },
-    {
-      "name": "🌍 非中国",
+      "name": "🌍 国外服务",
       "type": "select",
       "proxies": [
         "🚀 节点选择",
+        "✋ 手动选择",
+        "🇭🇰 香港节点",
+        "🇹🇼 台湾节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🌐 其他节点",
         "DIRECT",
         "REJECT"
       ]
@@ -214,6 +265,12 @@ function main(config) {
       "type": "select",
       "proxies": [
         "🚀 节点选择",
+        "✋ 手动选择",
+        "🇭🇰 香港节点",
+        "🇹🇼 台湾节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🌐 其他节点",
         "DIRECT",
         "REJECT"
       ]
@@ -325,6 +382,105 @@ function main(config) {
       "path": "./rules/Global_Domain.list",
       "interval": 86400
     }
+,
+    "Steam": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam.list",
+      "path": "./rules/Steam.list",
+      "interval": 86400
+    },
+    "Epic": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Epic/Epic.list",
+      "path": "./rules/Epic.list",
+      "interval": 86400
+    },
+    "EA": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/EA/EA.list",
+      "path": "./rules/EA.list",
+      "interval": 86400
+    },
+    "Blizzard": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Blizzard/Blizzard.list",
+      "path": "./rules/Blizzard.list",
+      "interval": 86400
+    },
+    "UBI": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/UBI/UBI.list",
+      "path": "./rules/UBI.list",
+      "interval": 86400
+    },
+    "Sony": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sony/Sony.list",
+      "path": "./rules/Sony.list",
+      "interval": 86400
+    },
+    "Rockstar": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Rockstar/Rockstar.list",
+      "path": "./rules/Rockstar.list",
+      "interval": 86400
+    },
+    "SteamCN": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SteamCN/SteamCN.list",
+      "path": "./rules/SteamCN.list",
+      "interval": 86400
+    },
+    "Twitter": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.list",
+      "path": "./rules/Twitter.list",
+      "interval": 86400
+    },
+    "Facebook": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.list",
+      "path": "./rules/Facebook.list",
+      "interval": 86400
+    },
+    "Whatsapp": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.list",
+      "path": "./rules/Whatsapp.list",
+      "interval": 86400
+    },
+    "Telegram": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.list",
+      "path": "./rules/Telegram.list",
+      "interval": 86400
+    },
+    "Line": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.list",
+      "path": "./rules/Line.list",
+      "interval": 86400
+    },
+    "TikTok": {
+      "type": "http",
+      "behavior": "classical",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.list",
+      "path": "./rules/TikTok.list",
+      "interval": 86400
+    }
   },
   "rules": [
     "AND,((DST-PORT,3478),(GEOIP,CN)),🔒 国内服务",
@@ -333,52 +489,49 @@ function main(config) {
     "AND,((DST-PORT,3478),(NETWORK,UDP)),🛡️ WebRTC 防泄露",
     "AND,((DST-PORT,5349),(NETWORK,UDP)),🛡️ WebRTC 防泄露",
     "AND,((DST-PORT,19302-19309),(NETWORK,UDP)),🛡️ WebRTC 防泄露",
+    "RULE-SET,BlockHttpDNS,🧱 DNS 防泄露",
     "DOMAIN,agent-stores.s3.us-east-1.amazonaws.com,DIRECT",
     "DOMAIN,localhost.weixin.qq.com,DIRECT",
+    "IP-CIDR,119.29.29.98/31,🔒 国内服务,no-resolve",
+    "DOMAIN,dm.wo.com.cn,REJECT",
+    "IP-CIDR,208.54.0.0/16,🇺🇸 美国节点,no-resolve",
+    "DOMAIN-SUFFIX,local,🏠 私有网络",
+    "DOMAIN-SUFFIX,in-addr.arpa,🏠 私有网络",
+    "DOMAIN-SUFFIX,ip6.arpa,🏠 私有网络",
+    "RULE-SET,Lan,🏠 私有网络",
     "DOMAIN,dns.weixin.qq.com.cn,🔒 国内服务",
     "DOMAIN,dns.weixin.qq.com,🔒 国内服务",
     "DOMAIN,multimedia.nt.qq.com.cn,🔒 国内服务",
     "DOMAIN-SUFFIX,qlogo.cn,🔒 国内服务",
     "DOMAIN-SUFFIX,qpic.cn,🔒 国内服务",
     "DOMAIN-SUFFIX,weixin.com,🔒 国内服务",
-    "IP-CIDR,119.29.29.98/31,🔒 国内服务,no-resolve",
-    "DOMAIN-SUFFIX,local,🏠 私有网络",
-    "DOMAIN-SUFFIX,in-addr.arpa,🏠 私有网络",
-    "DOMAIN-SUFFIX,ip6.arpa,🏠 私有网络",
-    "DOMAIN,dm.wo.com.cn,REJECT",
     "DOMAIN-SUFFIX,doubao.com,🔒 国内服务",
     "DOMAIN-SUFFIX,deepseek.com,🔒 国内服务",
     "DOMAIN-SUFFIX,deepseeksvc.com,🔒 国内服务",
     "DOMAIN-SUFFIX,xet.tech,🔒 国内服务",
+    "RULE-SET,BiliBili,🔒 国内服务",
+    "RULE-SET,China,🔒 国内服务",
+    "RULE-SET,China_Domain,🔒 国内服务",
+    "RULE-SET,SteamCN,🔒 国内服务",
     "DST-PORT,5223,🍏 苹果服务,tcp",
-    "IP-CIDR,208.54.0.0/16,🇺🇸 美国节点,no-resolve",
-    "RULE-SET,BlockHttpDNS,🧱 DNS 防泄露",
+    "RULE-SET,ApplePush,🍏 苹果服务",
+    "RULE-SET,Apple,🍏 苹果服务",
+    "RULE-SET,Apple_Domain,🍏 苹果服务",
+    "RULE-SET,Google,🔍 谷歌服务",
+    "DOMAIN-SUFFIX,muse.ai,🤖 人工智能",
+    "DOMAIN-SUFFIX,metaaiusercontent.com,🤖 人工智能",
+    "DOMAIN-SUFFIX,ecto1usercontent.com,🤖 人工智能",
+    "DOMAIN-SUFFIX,meta-agents-apps.workers.dev,🤖 人工智能",
+    "RULE-SET,AI,🤖 人工智能",
+    "RULE-SET,TikTok,🎵 海外抖音",
+    "RULE-SET,Twitter,💬 海外社交",
+    "RULE-SET,Facebook,💬 海外社交",
+    "RULE-SET,Whatsapp,💬 海外社交",
+    "RULE-SET,Telegram,💬 海外社交",
+    "RULE-SET,Line,💬 海外社交",
     "DOMAIN,translate.googleapis.com,📹 油管视频",
     "DOMAIN,translate-pa.googleapis.com,📹 油管视频",
-    "RULE-SET,Google,🔍 谷歌服务",
-    "DOMAIN-SUFFIX,muse.ai,🤖 AI 服务",
-    "DOMAIN-SUFFIX,metaaiusercontent.com,🤖 AI 服务",
-    "DOMAIN-SUFFIX,ecto1usercontent.com,🤖 AI 服务",
-    "DOMAIN-SUFFIX,meta-agents-apps.workers.dev,🤖 AI 服务",
-    "RULE-SET,AI,🤖 AI 服务",
     "RULE-SET,YouTube,📹 油管视频",
-    "RULE-SET,BiliBili,🔒 国内服务",
-    "RULE-SET,Lan,🏠 私有网络",
-    "RULE-SET,HSBC_HK,🏦 香港银行",
-    "RULE-SET,HK_Banks_Direct,🏦 香港银行",
-    "DOMAIN-SUFFIX,hsbc.com.hk,🏦 香港银行",
-    "DOMAIN-SUFFIX,hsbc.com,🏦 香港银行",
-    "DOMAIN-SUFFIX,hsbcnet.com,🏦 香港银行",
-    "DOMAIN-SUFFIX,hsbcgroup.com,🏦 香港银行",
-    "DOMAIN-SUFFIX,payme.hsbc.com.hk,🏦 香港银行",
-    "DOMAIN-SUFFIX,zabank.com,🏦 香港银行",
-    "DOMAIN-SUFFIX,za.group,🏦 香港银行",
-    "DOMAIN-SUFFIX,bank.za.group,🏦 香港银行",
-    "DOMAIN-SUFFIX,alipayhk.com,🏦 香港银行",
-    "DOMAIN-SUFFIX,alipay.hk,🏦 香港银行",
-    "DOMAIN-SUFFIX,alipayhk.com.hk,🏦 香港银行",
-    "DOMAIN-SUFFIX,antbank.hk,🏦 香港银行",
-    "DOMAIN-SUFFIX,antbank.com.hk,🏦 香港银行",
     "DOMAIN-SUFFIX,binance.com,💱 金融平台",
     "DOMAIN-SUFFIX,binance.us,💱 金融平台",
     "DOMAIN-SUFFIX,okx.com,💱 金融平台",
@@ -401,13 +554,30 @@ function main(config) {
     "DOMAIN-SUFFIX,huobi.com,💱 金融平台",
     "DOMAIN-SUFFIX,mexc.com,💱 金融平台",
     "DOMAIN-SUFFIX,bitmart.com,💱 金融平台",
-    "RULE-SET,ApplePush,🍏 苹果服务",
-    "RULE-SET,Apple,🍏 苹果服务",
-    "RULE-SET,Apple_Domain,🍏 苹果服务",
-    "RULE-SET,China,🔒 国内服务",
-    "RULE-SET,China_Domain,🔒 国内服务",
-    "RULE-SET,Global,🌍 非中国",
-    "RULE-SET,Global_Domain,🌍 非中国",
+    "RULE-SET,HSBC_HK,🏦 香港银行",
+    "RULE-SET,HK_Banks_Direct,🏦 香港银行",
+    "DOMAIN-SUFFIX,hsbc.com.hk,🏦 香港银行",
+    "DOMAIN-SUFFIX,hsbc.com,🏦 香港银行",
+    "DOMAIN-SUFFIX,hsbcnet.com,🏦 香港银行",
+    "DOMAIN-SUFFIX,hsbcgroup.com,🏦 香港银行",
+    "DOMAIN-SUFFIX,payme.hsbc.com.hk,🏦 香港银行",
+    "DOMAIN-SUFFIX,zabank.com,🏦 香港银行",
+    "DOMAIN-SUFFIX,za.group,🏦 香港银行",
+    "DOMAIN-SUFFIX,bank.za.group,🏦 香港银行",
+    "DOMAIN-SUFFIX,alipayhk.com,🏦 香港银行",
+    "DOMAIN-SUFFIX,alipay.hk,🏦 香港银行",
+    "DOMAIN-SUFFIX,alipayhk.com.hk,🏦 香港银行",
+    "DOMAIN-SUFFIX,antbank.hk,🏦 香港银行",
+    "DOMAIN-SUFFIX,antbank.com.hk,🏦 香港银行",
+    "RULE-SET,Steam,🎮 游戏平台",
+    "RULE-SET,Epic,🎮 游戏平台",
+    "RULE-SET,EA,🎮 游戏平台",
+    "RULE-SET,Blizzard,🎮 游戏平台",
+    "RULE-SET,UBI,🎮 游戏平台",
+    "RULE-SET,Sony,🎮 游戏平台",
+    "RULE-SET,Rockstar,🎮 游戏平台",
+    "RULE-SET,Global,🌍 国外服务",
+    "RULE-SET,Global_Domain,🌍 国外服务",
     "GEOIP,CN,🔒 国内服务",
     "MATCH,🐟 漏网之鱼"
   ]

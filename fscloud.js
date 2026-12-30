@@ -10,11 +10,12 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点"
-      ]
-    },
+      
+  },
     {
       "name": "✋ 手动选择",
       "type": "select",
@@ -45,6 +46,16 @@ function main(config) {
       "filter": "🇹🇼|TW|TWN|Taiwan|Taipei|taiwan|台湾|台灣|台北|台中|新北|彰化"
     },
     {
+      "name": "🇸🇬 狮城节点",
+      "type": "url-test",
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": 600,
+      "tolerance": 0,
+      "timeout": 5,
+      "include-all": true,
+      "filter": "🇸🇬|SG|Singapore|singapore|新加坡|狮城"
+    },
+    {
       "name": "🇯🇵 日本节点",
       "type": "url-test",
       "url": "http://www.gstatic.com/generate_204",
@@ -72,7 +83,7 @@ function main(config) {
       "tolerance": 0,
       "timeout": 5,
       "include-all": true,
-      "exclude-filter": "🇭🇰|HK|Hong|hong|香港|深港|沪港|京港|港|🇹🇼|TW|TWN|Taiwan|Taipei|taiwan|台湾|台灣|台北|台中|新北|彰化|🇯🇵|JP|Japan|japan|Tokyo|tokyo|日本|东京|大阪|🇺🇸|US|USA|America|america|United States|美国|凤凰城|洛杉矶|西雅图|芝加哥|纽约|沪美|美"
+      "exclude-filter": "🇭🇰|HK|Hong|hong|香港|深港|沪港|京港|港|🇹🇼|TW|TWN|Taiwan|Taipei|taiwan|台湾|台灣|台北|台中|新北|彰化|🇸🇬|SG|Singapore|singapore|新加坡|狮城|🇯🇵|JP|Japan|japan|Tokyo|tokyo|日本|东京|大阪|🇺🇸|US|USA|America|america|United States|美国|凤凰城|洛杉矶|西雅图|芝加哥|纽约|沪美|美"
     },
     {
       "name": "🏠 私有网络",
@@ -101,6 +112,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -115,6 +127,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -130,6 +143,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -145,6 +159,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -160,6 +175,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -175,6 +191,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -190,6 +207,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -205,6 +223,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -221,6 +240,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -253,6 +273,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",
@@ -268,6 +289,7 @@ function main(config) {
         "✋ 手动选择",
         "🇭🇰 香港节点",
         "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点",

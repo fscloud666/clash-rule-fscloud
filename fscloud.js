@@ -14,8 +14,8 @@ function main(config) {
         "🇯🇵 日本节点",
         "🇺🇸 美国节点",
         "🌐 其他节点"
-      
-  },
+      ]
+    },
     {
       "name": "✋ 手动选择",
       "type": "select",
